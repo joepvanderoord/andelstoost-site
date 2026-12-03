@@ -18,3 +18,28 @@
   for = "/aanmelden.html"
   [headers.values]
     Cache-Control = "no-store"
+
+# Tijdelijk verwijderde pagina's: oude links naar de homepage
+[[redirects]]
+  from = "/nieuws.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bedrijven.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nieuws"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bedrijven"
+  to = "/"
+  status = 301
+  force = true

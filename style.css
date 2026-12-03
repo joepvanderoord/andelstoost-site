@@ -50,8 +50,9 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .top{border-bottom:1px solid var(--line);background:var(--bg)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px;flex-wrap:wrap}
 .brand{text-decoration:none;color:var(--ink);line-height:1.15}
-.brand b{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:24px}
-.brand span{font-size:13px;color:var(--muted)}
+.brand{display:block}
+.brand img{display:block;height:48px;width:auto}
+@media (max-width:600px){.brand img{height:38px}}
 .nav{display:flex;gap:28px;flex-wrap:wrap}
 .nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
 .nav a:hover{color:var(--green)}
