@@ -37,7 +37,7 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .draft{background:var(--mark);color:var(--mark-ink);font-size:13px;text-align:center;padding:6px 16px}
 
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.sec{padding-block:clamp(56px,7vw,104px);border-top:1px solid var(--line)}
+.sec{padding-block:clamp(40px,5vw,72px);border-top:1px solid var(--line)}
 .sec.soft{background:var(--soft);border-top:0}
 .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.5vw,32px)}
 .row>.side{grid-column:1/span 4}
@@ -68,8 +68,8 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .arrow{font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
 
 /* Hero */
-.hero{padding-block:clamp(48px,6vw,88px) clamp(48px,6vw,80px)}
-.hero .main{display:flex;flex-direction:column;gap:28px}
+.hero{padding-block:clamp(32px,4vw,56px) clamp(32px,4vw,48px)}
+.hero .main{display:flex;flex-direction:column;gap:22px}
 .hero .who{font-size:15px;color:var(--muted);margin:0}
 .figs{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .figs li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -81,7 +81,7 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 @media(max-width:860px){.hero-row .side,.hero-row .main{grid-column:1/-1}.hero-row .side{margin:40px 0 0}}
 
 /* Groen band met citaat */
-.quote{background:var(--band);color:#fff;padding-block:clamp(56px,7vw,96px)}
+.quote{background:var(--band);color:#fff;padding-block:clamp(40px,5vw,72px)}
 .quote p{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(26px,3.2vw,42px);line-height:1.2;margin:0;max-width:26em}
 .quote small{display:block;margin-top:20px;font-size:15px;color:#bcd3cb}
 
@@ -195,3 +195,12 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .photo{margin:0}
 .photo img{display:block;width:100%;height:clamp(220px,30vw,440px);object-fit:cover;object-position:50% 45%;background:var(--soft)}
 .photo figcaption{font-size:13px;color:var(--muted);padding-block:10px 0}
+
+/* Kop van subpagina's: compact, titel links en intro rechts */
+.phead{padding-block:clamp(28px,3.5vw,48px)}
+.phead .row{align-items:end}
+.phead h1{font-size:clamp(36px,4vw,52px)}
+.phead .lead{margin:0}
+.phead+.sec,.photo+.sec{border-top:0}
+@media(max-width:860px){.phead .side{margin-bottom:12px}}
+.photo img{height:clamp(200px,26vw,380px)}
