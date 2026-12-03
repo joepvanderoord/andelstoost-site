@@ -216,3 +216,5 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .nav a[href="aanmelden.html"]{background:var(--band);color:#fff;padding:6px 14px;border-bottom:0}
 .nav a[href="aanmelden.html"]:hover{background:#0c2e27;color:#fff}
 @media(max-width:820px){.nav a[href="aanmelden.html"]{margin-top:12px;text-align:center;padding:12px}}
+
+.hero-photo img{height:clamp(260px,40vw,560px);object-position:50% 62%}
