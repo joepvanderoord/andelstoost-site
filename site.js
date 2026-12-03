@@ -76,15 +76,27 @@
     document.querySelectorAll('.firm').forEach(f => { f.hidden = t && !f.textContent.toLowerCase().includes(t); });
   });
 
-  /* Contactformulier (wordt op Netlify verwerkt via Netlify Forms) */
-  const form = document.querySelector('form[name=contact]');
-  if (form) form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const ok = document.getElementById('form-ok');
-    const err = document.getElementById('form-err');
-    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString() })
-      .then(r => { if (!r.ok) throw 0; form.hidden = true; ok.hidden = false; })
-      .catch(() => { err.hidden = false; });
+  /* Formulieren (worden op Netlify verwerkt via Netlify Forms) */
+  document.querySelectorAll('form[data-netlify]').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ok = document.getElementById(form.name + '-ok');
+      const err = document.getElementById(form.name + '-err');
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString() })
+        .then(r => { if (!r.ok) throw 0; form.hidden = true; ok.hidden = false; ok.scrollIntoView({ block: 'center' }); })
+        .catch(() => { err.hidden = false; });
+    });
   });
+
+  /* Incasso-velden alleen tonen (en verplicht maken) als het vinkje aan staat */
+  const inc = document.getElementById('a-incasso');
+  if (inc) {
+    const box = document.getElementById('incasso-velden');
+    const sync = () => {
+      box.hidden = !inc.checked;
+      box.querySelectorAll('input').forEach(i => { i.required = inc.checked; if (!inc.checked) i.value = ''; });
+    };
+    inc.addEventListener('change', sync); sync();
+  }
 }
