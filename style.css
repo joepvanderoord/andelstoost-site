@@ -190,3 +190,8 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .cookie-opts input{width:18px;height:18px;margin-top:3px;flex:none}
 .cookie-opts small{display:block;color:var(--muted);font-size:13px}
 @media(max-width:760px){.cookie .wrap{grid-template-columns:minmax(0,1fr)}.cookie-opts{grid-template-columns:minmax(0,1fr)}}
+
+/* Luchtfoto */
+.photo{margin:0}
+.photo img{display:block;width:100%;height:clamp(220px,30vw,440px);object-fit:cover;object-position:50% 45%;background:var(--soft)}
+.photo figcaption{font-size:13px;color:var(--muted);padding-block:10px 0}
