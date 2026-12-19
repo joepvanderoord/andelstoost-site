@@ -27,19 +27,7 @@
   force = true
 
 [[redirects]]
-  from = "/bedrijven.html"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/nieuws"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/bedrijven"
   to = "/"
   status = 301
   force = true

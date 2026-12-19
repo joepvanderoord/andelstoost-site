@@ -142,8 +142,10 @@ mark.todo{background:var(--mark);color:var(--mark-ink);padding:0 .15em}
 .search{width:100%;max-width:440px;font:16px 'DM Sans',sans-serif;padding:13px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);margin-bottom:32px;border-radius:0}
 .search:focus{outline:0;border-bottom-color:var(--green);box-shadow:0 1px 0 var(--green)}
 .firms{border-top:1px solid var(--ink)}
-.firm{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.firm{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1.1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .firm span{color:var(--muted)}
+.firm .web a{color:var(--green);overflow-wrap:anywhere}
+@media(max-width:700px){.firm{grid-template-columns:minmax(0,1fr);gap:2px}.firm .web:empty{display:none}}
 
 /* Formulier */
 .form{display:grid;gap:22px;max-width:620px}
